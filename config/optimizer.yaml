@@ -1,0 +1,73 @@
+# Number of optimization generations to run.
+# Higher = better search, more cost/time.
+rounds: 3
+
+# Number of pitch candidates evaluated per round.
+# Total evaluation load scales roughly with this value.
+candidates_per_round: 15
+
+# Fraction of top candidates kept as "parents" for the next round.
+# 0.4 means keep top 40%.
+survivor_ratio: 0.4
+
+# Number of mutated variants generated from survivors each round.
+mutations_per_round: 8
+
+# Number of recombination steps (mixing parent ideas) each round.
+recombinations_per_round: 4
+
+# Personas used in non-final rounds for staged evaluation.
+# Final round still uses all personas.
+early_subset_size: 8
+
+# Hard maximum characters for each pitch (competition limit).
+max_pitch_chars: 140
+
+# Parser retry count for a single persona evaluation if response is malformed.
+max_retries_per_eval: 2
+
+# Random seed for reproducibility (candidate sampling/order).
+seed: 42
+
+# Number of top results printed in terminal summary.
+top_n_display: 5
+
+# Output directory for JSON and CSV run artifacts.
+out_dir: out
+
+# If true, allow LLM to generate extra initial seeds.
+# If false, starts only from built-in default seed pitches.
+use_seed_generation: true
+
+# Delay (seconds) before each API call to reduce rate-limit risk.
+request_pause_seconds: 0.0
+
+# Reserved for future parallel execution control.
+# Current implementation runs effectively sequentially; this field is not actively used yet.
+max_workers: 15
+
+# OpenAI model used for both candidate generation and persona evaluation.
+model: gpt-5-mini
+
+# Sampling temperature for generation/evaluation calls.
+# Higher = more variation, lower = more deterministic.
+temperature: 1.0
+
+# Max response tokens per API call.
+max_completion_tokens: 2000
+
+# Request timeout in seconds for each API call.
+timeout_seconds: 30
+
+# Max API retry attempts on transient failures (429/timeout/5xx).
+api_max_attempts: 3
+
+# Initial retry backoff delay in seconds.
+backoff_initial_seconds: 1
+
+# Exponential backoff multiplier after each failed attempt.
+backoff_multiplier: 2
+
+# Verbose logs for round/candidate/persona/API-attempt progress.
+verbose: true
+

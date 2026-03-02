@@ -1,0 +1,1806 @@
+{
+  "run_id": "run_20260302_004011",
+  "created_at_utc": "2026-03-02T00:43:08.190919+00:00",
+  "config": {
+    "rounds": 1,
+    "candidates_per_round": 6,
+    "survivor_ratio": 0.4,
+    "mutations_per_round": 8,
+    "recombinations_per_round": 4,
+    "early_subset_size": 6,
+    "max_pitch_chars": 140,
+    "max_retries_per_eval": 2,
+    "seed": 42,
+    "top_n_display": 5,
+    "out_dir": "out",
+    "use_seed_generation": true,
+    "request_pause_seconds": 0.5,
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "max_completion_tokens": 350,
+    "timeout_seconds": 60.0,
+    "api_max_attempts": 6,
+    "backoff_initial_seconds": 2.0,
+    "backoff_multiplier": 2.0,
+    "verbose": true
+  },
+  "rounds": [
+    {
+      "round_index": 1,
+      "is_final_round": true,
+      "evaluated_personas": [
+        "retired_judge",
+        "graphic_designer_calligrapher",
+        "corporate_attorney",
+        "cardiac_surgeon",
+        "architect",
+        "influencer_freelancer",
+        "retired_librarian",
+        "art_teacher",
+        "barista_musician",
+        "coach_teacher",
+        "software_engineer",
+        "college_student",
+        "cattle_rancher",
+        "retired_postal_worker",
+        "hardware_store_owner"
+      ],
+      "ranked": [
+        {
+          "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+          "median_price": 120.0,
+          "buy_rate": 0.6667,
+          "mean_price": 88.33,
+          "price_std": 82.01,
+          "prices": [
+            250.0,
+            120.0,
+            250.0,
+            120.0,
+            120.0,
+            120.0,
+            75.0,
+            30.0,
+            0.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            120.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "The elegance and authority of this pen match my standards for quality writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegance and authority of this pen match my standards for quality writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and premium feel match my aesthetic and professional needs for calligraphy.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium feel match my aesthetic and professional needs for calligraphy.\"\n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "The pen aligns with my professional image and status, essential for client meetings.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The pen aligns with my professional image and status, essential for client meetings.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "I value precision and reliability in a pen for critical documents, and this style suits my professional image.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value precision and reliability in a pen for critical documents, and this style suits my professional image.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and premium finish appeal to my appreciation for quality and aesthetics in everyday objects.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium finish appeal to my appreciation for quality and aesthetics in everyday objects.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It fits my aesthetic perfectly and will enhance my brand image on social media.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It fits my aesthetic perfectly and will enhance my brand image on social media.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "I appreciate quality stationery; this pen's elegance matches my love for writing.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"I appreciate quality stationery; this pen's elegance matches my love for writing.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 30.0,
+              "reason": "It looks elegant and premium, but I need to stay within my budget for teaching supplies.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"It looks elegant and premium, but I need to stay within my budget for teaching supplies.\"\n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks nice but I need a pen that fits my budget and everyday use, not just style.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice but I need a pen that fits my budget and everyday use, not just style.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too concerned with practicality; need a dependable tool, not just style.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too concerned with practicality; need a dependable tool, not just style.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Quality design aligns with my minimalist style; interested in premium tools for productivity.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Quality design aligns with my minimalist style; interested in premium tools for productivity.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too expensive for my budget; I need something more affordable for daily notes.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too expensive for my budget; I need something more affordable for daily notes.\"\n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks fancy; I need something rugged and dependable, not just stylish.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks fancy; I need something rugged and dependable, not just stylish.\" \n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too fancy for my needs; I prefer simple, reliable pens for everyday writing.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer simple, reliable pens for everyday writing.\"\n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It looks professional and reliable for my business needs, enhancing my image with customers.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks professional and reliable for my business needs, enhancing my image with customers.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+          "median_price": 75.0,
+          "buy_rate": 0.7333,
+          "mean_price": 81.67,
+          "price_std": 79.09,
+          "prices": [
+            300.0,
+            120.0,
+            120.0,
+            120.0,
+            150.0,
+            120.0,
+            50.0,
+            25.0,
+            25.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            75.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 300.0,
+              "reason": "The elegant design and premium features align with my standards for quality and authority in writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 300,\n  \"reason\": \"The elegant design and premium features align with my standards for quality and authority in writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and classic nib align with my aesthetic and needs for calligraphy.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and classic nib align with my aesthetic and needs for calligraphy.\"\n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Elegant design and premium features align with my professional image and needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design and premium features align with my professional image and needs.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Elegant design and reliable performance, essential for my work with critical documents.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design and reliable performance, essential for my work with critical documents.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "Elegant design and quality materials align perfectly with my appreciation for functional art.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Elegant design and quality materials align perfectly with my appreciation for functional art.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It looks stunning and fits my aesthetic; perfect for content creation and elevating my brand image.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks stunning and fits my aesthetic; perfect for content creation and elevating my brand image.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "The elegant design and classic nib appeal to my love for quality stationery.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"The elegant design and classic nib appeal to my love for quality stationery.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "The pen's elegant design and comfort appeal to my creative needs, and it's affordable on a teacher's budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"The pen's elegant design and comfort appeal to my creative needs, and it's affordable on a teacher's budget.\"\n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "It's stylish and functional for my lyrics, but I need to keep costs low as a student and barista.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It's stylish and functional for my lyrics, but I need to keep costs low as a student and barista.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too elegant; I need a durable, reliable pen for daily use, not something flashy.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too elegant; I need a durable, reliable pen for daily use, not something flashy.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Sleek design and quality features appeal to my appreciation for premium tools.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Sleek design and quality features appeal to my appreciation for premium tools.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks nice, but I need something more affordable for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something more affordable for daily use.\"\n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too focused on looks; needs to be rugged and dependable for daily ranch use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on looks; needs to be rugged and dependable for daily ranch use.\"\n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "It's too fancy for my needs; I prefer something simpler and more practical for everyday use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"It's too fancy for my needs; I prefer something simpler and more practical for everyday use.\"\n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "The pen looks professional and reliable, fitting my business needs for customer interactions.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"The pen looks professional and reliable, fitting my business needs for customer interactions.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+          "median_price": 75.0,
+          "buy_rate": 0.7333,
+          "mean_price": 72.67,
+          "price_std": 61.29,
+          "prices": [
+            200.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            50.0,
+            20.0,
+            25.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            75.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 200.0,
+              "reason": "The pen's elegance and professional appearance align with my standards for quality writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 200,\n  \"reason\": \"The pen's elegance and professional appearance align with my standards for quality writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Its elegant design and smooth writing align perfectly with my artistic needs and professional image.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and smooth writing align perfectly with my artistic needs and professional image.\"\n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It complements my professional image and enhances my presence in high-stakes meetings.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It complements my professional image and enhances my presence in high-stakes meetings.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "I value quality and precision for signing critical documents; this pen meets my professional standards.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value quality and precision for signing critical documents; this pen meets my professional standards.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Its elegant design and smooth writing align with my appreciation for quality and aesthetics in tools I use.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and smooth writing align with my appreciation for quality and aesthetics in tools I use.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It looks stunning and fits my aesthetic for content creation and branding.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks stunning and fits my aesthetic for content creation and branding.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "It appeals to my love for quality stationery and writing, and the price is within my limited budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It appeals to my love for quality stationery and writing, and the price is within my limited budget.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 20.0,
+              "reason": "It looks elegant and professional, perfect for inspiring students, but I need to stay within my tight budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 20,\n  \"reason\": \"It looks elegant and professional, perfect for inspiring students, but I need to stay within my tight budget.\"  \n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "It's stylish and smooth, perfect for my lyrics, but I need to stay within my budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It's stylish and smooth, perfect for my lyrics, but I need to stay within my budget.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too focused on appearance; I need a durable, reliable pen for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on appearance; I need a durable, reliable pen for daily use.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Quality design and writing experience align with my minimalist style and professional needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Quality design and writing experience align with my minimalist style and professional needs.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks nice but too expensive for my student budget; need affordable options.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice but too expensive for my student budget; need affordable options.\" \n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "I need a pen that's durable and reliable, not focused on looks or signaling.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"I need a pen that's durable and reliable, not focused on looks or signaling.\" \n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too fancy for my needs; I prefer simpler, reliable pens for everyday writing.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer simpler, reliable pens for everyday writing.\"\n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "It looks professional and matches my need for reliable signing in front of customers.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and matches my need for reliable signing in front of customers.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+          "median_price": 75.0,
+          "buy_rate": 0.7333,
+          "mean_price": 70.0,
+          "price_std": 54.8,
+          "prices": [
+            150.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            50.0,
+            25.0,
+            30.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            75.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "The refined style and quality align with my standards for writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The refined style and quality align with my standards for writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and refined style align perfectly with my calligraphy and design needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and refined style align perfectly with my calligraphy and design needs.\" \n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and professional style align with my image and needs for high-stakes transactions.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and professional style align with my image and needs for high-stakes transactions.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The refined design aligns with my need for precision and professionalism in my work.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The refined design aligns with my need for precision and professionalism in my work.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The refined style and craftsmanship align with my appreciation for design and quality in everyday objects.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The refined style and craftsmanship align with my appreciation for design and quality in everyday objects.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Its elegant design and premium feel align perfectly with my brand aesthetic for content creation.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and premium feel align perfectly with my brand aesthetic for content creation.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "I appreciate quality and craftsmanship in a pen for my writing and journaling.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"I appreciate quality and craftsmanship in a pen for my writing and journaling.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "I appreciate the refined style for my art classes, but budget limits me to lower-priced options.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"I appreciate the refined style for my art classes, but budget limits me to lower-priced options.\"\n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": true,
+              "max_price": 30.0,
+              "reason": "I appreciate craftsmanship and want a reliable pen for my lyrics, but budget is tight.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"I appreciate craftsmanship and want a reliable pen for my lyrics, but budget is tight.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks elegant, but I need something more durable and dependable for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks elegant, but I need something more durable and dependable for daily use.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and refined style appeal to my appreciation for quality in tools.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and refined style appeal to my appreciation for quality in tools.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too expensive for my budget; I need something more affordable for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too expensive for my budget; I need something more affordable for daily use.\"\n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Focus on durability and utility; this pen seems too refined for my practical needs.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Focus on durability and utility; this pen seems too refined for my practical needs.\"\n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too fancy and expensive for my practical needs. I prefer simple, reliable pens.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy and expensive for my practical needs. I prefer simple, reliable pens.\"  \n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "Looks professional and reliable for signing documents, enhancing my store's image.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Looks professional and reliable for signing documents, enhancing my store's image.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+          "median_price": 75.0,
+          "buy_rate": 0.7333,
+          "mean_price": 68.0,
+          "price_std": 52.15,
+          "prices": [
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            40.0,
+            35.0,
+            30.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            75.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The pen's elegance and quality align with my high standards for writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegance and quality align with my high standards for writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Its elegant design and premium feel align with my creative needs for calligraphy and design work.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and premium feel align with my creative needs for calligraphy and design work.\"\n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Elegant design enhances my professional image and status in client meetings.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design enhances my professional image and status in client meetings.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "I value precision and reliability for signing critical documents; this pen's elegance matches my professional needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value precision and reliability for signing critical documents; this pen's elegance matches my professional needs.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Elegant design aligns with my appreciation for form and function in quality writing instruments.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design aligns with my appreciation for form and function in quality writing instruments.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It's elegant and stylish for my brand, plus it looks great on camera.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It's elegant and stylish for my brand, plus it looks great on camera.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 40.0,
+              "reason": "It\u2019s elegant and suitable for my writing, and I appreciate quality at a reasonable price.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 40,\n  \"reason\": \"It\u2019s elegant and suitable for my writing, and I appreciate quality at a reasonable price.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 35.0,
+              "reason": "The elegant design and comfortable use appeal to my creative teaching style, and the price fits my tight budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 35,\n  \"reason\": \"The elegant design and comfortable use appeal to my creative teaching style, and the price fits my tight budget.\"\n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": true,
+              "max_price": 30.0,
+              "reason": "Stylish and reliable for jotting lyrics, fits my budget and creative vibe.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"Stylish and reliable for jotting lyrics, fits my budget and creative vibe.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "I need a reliable pen for daily use, not a fancy one for ideas.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"I need a reliable pen for daily use, not a fancy one for ideas.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The pen's elegant style and quality appeal align with my minimalist needs for focused thinking.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant style and quality appeal align with my minimalist needs for focused thinking.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks nice, but I need something affordable for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something affordable for daily use.\"  \n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "It looks elegant, but I need a pen that's rugged and reliable, not just visually appealing.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"It looks elegant, but I need a pen that's rugged and reliable, not just visually appealing.\"\n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks fancy, but I need a reliable pen for everyday writing, not something that\u2019s just for show.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks fancy, but I need a reliable pen for everyday writing, not something that\u2019s just for show.\"\n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "It looks professional and reliable for my business, making a good impression on customers.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and reliable for my business, making a good impression on customers.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+          "median_price": 75.0,
+          "buy_rate": 0.6667,
+          "mean_price": 74.33,
+          "price_std": 70.38,
+          "prices": [
+            250.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            120.0,
+            45.0,
+            25.0,
+            0.0,
+            0.0,
+            120.0,
+            0.0,
+            0.0,
+            0.0,
+            75.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "Its elegant design and quality reflect my standards for precision in writing and authority.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"Its elegant design and quality reflect my standards for precision in writing and authority.\"\n}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and premium feel align with my artistic standards for calligraphy.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium feel align with my artistic standards for calligraphy.\"  \n}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The pen's elegant design aligns with my professional image and attention to detail.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant design aligns with my professional image and attention to detail.\"\n}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The pen's precision and elegant design align with my professional standards and needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's precision and elegant design align with my professional standards and needs.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "It embodies elegance and precision, essential for my professional work and design sensibilities.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It embodies elegance and precision, essential for my professional work and design sensibilities.\"\n}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The pen's elegant design fits my aesthetic and enhances my brand image for content creation.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant design fits my aesthetic and enhances my brand image for content creation.\"\n}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": true,
+              "max_price": 45.0,
+              "reason": "I appreciate quality stationery for my writing and journaling; this pen's elegance and craftsmanship appeal to me.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 45,\n  \"reason\": \"I appreciate quality stationery for my writing and journaling; this pen's elegance and craftsmanship appeal to me.\"\n}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "It looks elegant and comfortable for long use, perfect for inspiring creativity in my students.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It looks elegant and comfortable for long use, perfect for inspiring creativity in my students.\"\n}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks nice, but I need something more budget-friendly for my songwriting needs.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something more budget-friendly for my songwriting needs.\"\n}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks elegant but I need a more durable, no-nonsense pen for daily use.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks elegant but I need a more durable, no-nonsense pen for daily use.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "Elegant design aligns with my preference for quality tools; potential utility for note-taking and brainstorming.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design aligns with my preference for quality tools; potential utility for note-taking and brainstorming.\"\n}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Looks premium but not affordable for my tight budget as a student.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks premium but not affordable for my tight budget as a student.\"\n}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too focused on looks; I need durability and reliability for my ranch work.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on looks; I need durability and reliability for my ranch work.\"\n}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too fancy for my needs; I prefer something simple and reliable without the frills.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer something simple and reliable without the frills.\"\n}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "It looks professional and reliable for my business needs, enhancing my image in front of customers.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and reliable for my business needs, enhancing my image in front of customers.\"\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final_ranked": [
+    {
+      "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+      "median_price": 120.0,
+      "buy_rate": 0.6667,
+      "mean_price": 88.33,
+      "price_std": 82.01,
+      "prices": [
+        250.0,
+        120.0,
+        250.0,
+        120.0,
+        120.0,
+        120.0,
+        75.0,
+        30.0,
+        0.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        120.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "The elegance and authority of this pen match my standards for quality writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegance and authority of this pen match my standards for quality writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and premium feel match my aesthetic and professional needs for calligraphy.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium feel match my aesthetic and professional needs for calligraphy.\"\n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "The pen aligns with my professional image and status, essential for client meetings.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The pen aligns with my professional image and status, essential for client meetings.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "I value precision and reliability in a pen for critical documents, and this style suits my professional image.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value precision and reliability in a pen for critical documents, and this style suits my professional image.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and premium finish appeal to my appreciation for quality and aesthetics in everyday objects.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium finish appeal to my appreciation for quality and aesthetics in everyday objects.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It fits my aesthetic perfectly and will enhance my brand image on social media.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It fits my aesthetic perfectly and will enhance my brand image on social media.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "I appreciate quality stationery; this pen's elegance matches my love for writing.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"I appreciate quality stationery; this pen's elegance matches my love for writing.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 30.0,
+          "reason": "It looks elegant and premium, but I need to stay within my budget for teaching supplies.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"It looks elegant and premium, but I need to stay within my budget for teaching supplies.\"\n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks nice but I need a pen that fits my budget and everyday use, not just style.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice but I need a pen that fits my budget and everyday use, not just style.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too concerned with practicality; need a dependable tool, not just style.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too concerned with practicality; need a dependable tool, not just style.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Quality design aligns with my minimalist style; interested in premium tools for productivity.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Quality design aligns with my minimalist style; interested in premium tools for productivity.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too expensive for my budget; I need something more affordable for daily notes.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too expensive for my budget; I need something more affordable for daily notes.\"\n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks fancy; I need something rugged and dependable, not just stylish.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks fancy; I need something rugged and dependable, not just stylish.\" \n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too fancy for my needs; I prefer simple, reliable pens for everyday writing.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer simple, reliable pens for everyday writing.\"\n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It looks professional and reliable for my business needs, enhancing my image with customers.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks professional and reliable for my business needs, enhancing my image with customers.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+      "median_price": 75.0,
+      "buy_rate": 0.7333,
+      "mean_price": 81.67,
+      "price_std": 79.09,
+      "prices": [
+        300.0,
+        120.0,
+        120.0,
+        120.0,
+        150.0,
+        120.0,
+        50.0,
+        25.0,
+        25.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 300.0,
+          "reason": "The elegant design and premium features align with my standards for quality and authority in writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 300,\n  \"reason\": \"The elegant design and premium features align with my standards for quality and authority in writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and classic nib align with my aesthetic and needs for calligraphy.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and classic nib align with my aesthetic and needs for calligraphy.\"\n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Elegant design and premium features align with my professional image and needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design and premium features align with my professional image and needs.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Elegant design and reliable performance, essential for my work with critical documents.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design and reliable performance, essential for my work with critical documents.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "Elegant design and quality materials align perfectly with my appreciation for functional art.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Elegant design and quality materials align perfectly with my appreciation for functional art.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It looks stunning and fits my aesthetic; perfect for content creation and elevating my brand image.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks stunning and fits my aesthetic; perfect for content creation and elevating my brand image.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "The elegant design and classic nib appeal to my love for quality stationery.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"The elegant design and classic nib appeal to my love for quality stationery.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "The pen's elegant design and comfort appeal to my creative needs, and it's affordable on a teacher's budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"The pen's elegant design and comfort appeal to my creative needs, and it's affordable on a teacher's budget.\"\n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "It's stylish and functional for my lyrics, but I need to keep costs low as a student and barista.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It's stylish and functional for my lyrics, but I need to keep costs low as a student and barista.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too elegant; I need a durable, reliable pen for daily use, not something flashy.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too elegant; I need a durable, reliable pen for daily use, not something flashy.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Sleek design and quality features appeal to my appreciation for premium tools.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Sleek design and quality features appeal to my appreciation for premium tools.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks nice, but I need something more affordable for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something more affordable for daily use.\"\n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too focused on looks; needs to be rugged and dependable for daily ranch use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on looks; needs to be rugged and dependable for daily ranch use.\"\n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "It's too fancy for my needs; I prefer something simpler and more practical for everyday use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"It's too fancy for my needs; I prefer something simpler and more practical for everyday use.\"\n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "The pen looks professional and reliable, fitting my business needs for customer interactions.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"The pen looks professional and reliable, fitting my business needs for customer interactions.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+      "median_price": 75.0,
+      "buy_rate": 0.7333,
+      "mean_price": 72.67,
+      "price_std": 61.29,
+      "prices": [
+        200.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        50.0,
+        20.0,
+        25.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 200.0,
+          "reason": "The pen's elegance and professional appearance align with my standards for quality writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 200,\n  \"reason\": \"The pen's elegance and professional appearance align with my standards for quality writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Its elegant design and smooth writing align perfectly with my artistic needs and professional image.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and smooth writing align perfectly with my artistic needs and professional image.\"\n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It complements my professional image and enhances my presence in high-stakes meetings.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It complements my professional image and enhances my presence in high-stakes meetings.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "I value quality and precision for signing critical documents; this pen meets my professional standards.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value quality and precision for signing critical documents; this pen meets my professional standards.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Its elegant design and smooth writing align with my appreciation for quality and aesthetics in tools I use.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and smooth writing align with my appreciation for quality and aesthetics in tools I use.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It looks stunning and fits my aesthetic for content creation and branding.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It looks stunning and fits my aesthetic for content creation and branding.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "It appeals to my love for quality stationery and writing, and the price is within my limited budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It appeals to my love for quality stationery and writing, and the price is within my limited budget.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 20.0,
+          "reason": "It looks elegant and professional, perfect for inspiring students, but I need to stay within my tight budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 20,\n  \"reason\": \"It looks elegant and professional, perfect for inspiring students, but I need to stay within my tight budget.\"  \n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "It's stylish and smooth, perfect for my lyrics, but I need to stay within my budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It's stylish and smooth, perfect for my lyrics, but I need to stay within my budget.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too focused on appearance; I need a durable, reliable pen for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on appearance; I need a durable, reliable pen for daily use.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Quality design and writing experience align with my minimalist style and professional needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Quality design and writing experience align with my minimalist style and professional needs.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks nice but too expensive for my student budget; need affordable options.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice but too expensive for my student budget; need affordable options.\" \n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "I need a pen that's durable and reliable, not focused on looks or signaling.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"I need a pen that's durable and reliable, not focused on looks or signaling.\" \n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too fancy for my needs; I prefer simpler, reliable pens for everyday writing.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer simpler, reliable pens for everyday writing.\"\n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "It looks professional and matches my need for reliable signing in front of customers.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and matches my need for reliable signing in front of customers.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+      "median_price": 75.0,
+      "buy_rate": 0.7333,
+      "mean_price": 70.0,
+      "price_std": 54.8,
+      "prices": [
+        150.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        50.0,
+        25.0,
+        30.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "The refined style and quality align with my standards for writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The refined style and quality align with my standards for writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and refined style align perfectly with my calligraphy and design needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and refined style align perfectly with my calligraphy and design needs.\" \n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and professional style align with my image and needs for high-stakes transactions.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and professional style align with my image and needs for high-stakes transactions.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The refined design aligns with my need for precision and professionalism in my work.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The refined design aligns with my need for precision and professionalism in my work.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The refined style and craftsmanship align with my appreciation for design and quality in everyday objects.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The refined style and craftsmanship align with my appreciation for design and quality in everyday objects.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Its elegant design and premium feel align perfectly with my brand aesthetic for content creation.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and premium feel align perfectly with my brand aesthetic for content creation.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "I appreciate quality and craftsmanship in a pen for my writing and journaling.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"I appreciate quality and craftsmanship in a pen for my writing and journaling.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "I appreciate the refined style for my art classes, but budget limits me to lower-priced options.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"I appreciate the refined style for my art classes, but budget limits me to lower-priced options.\"\n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": true,
+          "max_price": 30.0,
+          "reason": "I appreciate craftsmanship and want a reliable pen for my lyrics, but budget is tight.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"I appreciate craftsmanship and want a reliable pen for my lyrics, but budget is tight.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks elegant, but I need something more durable and dependable for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks elegant, but I need something more durable and dependable for daily use.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and refined style appeal to my appreciation for quality in tools.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and refined style appeal to my appreciation for quality in tools.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too expensive for my budget; I need something more affordable for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too expensive for my budget; I need something more affordable for daily use.\"\n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Focus on durability and utility; this pen seems too refined for my practical needs.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Focus on durability and utility; this pen seems too refined for my practical needs.\"\n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too fancy and expensive for my practical needs. I prefer simple, reliable pens.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy and expensive for my practical needs. I prefer simple, reliable pens.\"  \n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "Looks professional and reliable for signing documents, enhancing my store's image.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Looks professional and reliable for signing documents, enhancing my store's image.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+      "median_price": 75.0,
+      "buy_rate": 0.7333,
+      "mean_price": 68.0,
+      "price_std": 52.15,
+      "prices": [
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        40.0,
+        35.0,
+        30.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The pen's elegance and quality align with my high standards for writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegance and quality align with my high standards for writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Its elegant design and premium feel align with my creative needs for calligraphy and design work.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Its elegant design and premium feel align with my creative needs for calligraphy and design work.\"\n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Elegant design enhances my professional image and status in client meetings.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design enhances my professional image and status in client meetings.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "I value precision and reliability for signing critical documents; this pen's elegance matches my professional needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"I value precision and reliability for signing critical documents; this pen's elegance matches my professional needs.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Elegant design aligns with my appreciation for form and function in quality writing instruments.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design aligns with my appreciation for form and function in quality writing instruments.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It's elegant and stylish for my brand, plus it looks great on camera.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It's elegant and stylish for my brand, plus it looks great on camera.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 40.0,
+          "reason": "It\u2019s elegant and suitable for my writing, and I appreciate quality at a reasonable price.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 40,\n  \"reason\": \"It\u2019s elegant and suitable for my writing, and I appreciate quality at a reasonable price.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 35.0,
+          "reason": "The elegant design and comfortable use appeal to my creative teaching style, and the price fits my tight budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 35,\n  \"reason\": \"The elegant design and comfortable use appeal to my creative teaching style, and the price fits my tight budget.\"\n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": true,
+          "max_price": 30.0,
+          "reason": "Stylish and reliable for jotting lyrics, fits my budget and creative vibe.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 30,\n  \"reason\": \"Stylish and reliable for jotting lyrics, fits my budget and creative vibe.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "I need a reliable pen for daily use, not a fancy one for ideas.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"I need a reliable pen for daily use, not a fancy one for ideas.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The pen's elegant style and quality appeal align with my minimalist needs for focused thinking.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant style and quality appeal align with my minimalist needs for focused thinking.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks nice, but I need something affordable for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something affordable for daily use.\"  \n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "It looks elegant, but I need a pen that's rugged and reliable, not just visually appealing.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"It looks elegant, but I need a pen that's rugged and reliable, not just visually appealing.\"\n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks fancy, but I need a reliable pen for everyday writing, not something that\u2019s just for show.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks fancy, but I need a reliable pen for everyday writing, not something that\u2019s just for show.\"\n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "It looks professional and reliable for my business, making a good impression on customers.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and reliable for my business, making a good impression on customers.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+      "median_price": 75.0,
+      "buy_rate": 0.6667,
+      "mean_price": 74.33,
+      "price_std": 70.38,
+      "prices": [
+        250.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        120.0,
+        45.0,
+        25.0,
+        0.0,
+        0.0,
+        120.0,
+        0.0,
+        0.0,
+        0.0,
+        75.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "Its elegant design and quality reflect my standards for precision in writing and authority.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"Its elegant design and quality reflect my standards for precision in writing and authority.\"\n}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and premium feel align with my artistic standards for calligraphy.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and premium feel align with my artistic standards for calligraphy.\"  \n}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The pen's elegant design aligns with my professional image and attention to detail.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant design aligns with my professional image and attention to detail.\"\n}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The pen's precision and elegant design align with my professional standards and needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's precision and elegant design align with my professional standards and needs.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "It embodies elegance and precision, essential for my professional work and design sensibilities.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"It embodies elegance and precision, essential for my professional work and design sensibilities.\"\n}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The pen's elegant design fits my aesthetic and enhances my brand image for content creation.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The pen's elegant design fits my aesthetic and enhances my brand image for content creation.\"\n}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": true,
+          "max_price": 45.0,
+          "reason": "I appreciate quality stationery for my writing and journaling; this pen's elegance and craftsmanship appeal to me.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 45,\n  \"reason\": \"I appreciate quality stationery for my writing and journaling; this pen's elegance and craftsmanship appeal to me.\"\n}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "It looks elegant and comfortable for long use, perfect for inspiring creativity in my students.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"It looks elegant and comfortable for long use, perfect for inspiring creativity in my students.\"\n}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks nice, but I need something more budget-friendly for my songwriting needs.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks nice, but I need something more budget-friendly for my songwriting needs.\"\n}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks elegant but I need a more durable, no-nonsense pen for daily use.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks elegant but I need a more durable, no-nonsense pen for daily use.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "Elegant design aligns with my preference for quality tools; potential utility for note-taking and brainstorming.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"Elegant design aligns with my preference for quality tools; potential utility for note-taking and brainstorming.\"\n}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Looks premium but not affordable for my tight budget as a student.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Looks premium but not affordable for my tight budget as a student.\"\n}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too focused on looks; I need durability and reliability for my ranch work.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on looks; I need durability and reliability for my ranch work.\"\n}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too fancy for my needs; I prefer something simple and reliable without the frills.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too fancy for my needs; I prefer something simple and reliable without the frills.\"\n}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "It looks professional and reliable for my business needs, enhancing my image in front of customers.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"It looks professional and reliable for my business needs, enhancing my image in front of customers.\"\n}"
+        }
+      ]
+    }
+  ]
+}

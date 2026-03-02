@@ -1,0 +1,637 @@
+{
+  "run_id": "run_20260302_000740",
+  "created_at_utc": "2026-03-02T00:40:19.614655+00:00",
+  "config": {
+    "rounds": 1,
+    "candidates_per_round": 2,
+    "survivor_ratio": 0.4,
+    "mutations_per_round": 8,
+    "recombinations_per_round": 4,
+    "early_subset_size": 6,
+    "max_pitch_chars": 140,
+    "max_retries_per_eval": 2,
+    "seed": 42,
+    "top_n_display": 5,
+    "out_dir": "out",
+    "use_seed_generation": true,
+    "request_pause_seconds": 0.5,
+    "model": "gpt-4o-mini",
+    "temperature": 0.7,
+    "max_completion_tokens": 350,
+    "timeout_seconds": 60.0,
+    "api_max_attempts": 6,
+    "backoff_initial_seconds": 2.0,
+    "backoff_multiplier": 2.0
+  },
+  "rounds": [
+    {
+      "round_index": 1,
+      "is_final_round": true,
+      "evaluated_personas": [
+        "college_student",
+        "surgeon",
+        "rancher",
+        "attorney",
+        "high_school_teacher",
+        "startup_founder",
+        "retired_veteran",
+        "graphic_designer",
+        "small_business_owner",
+        "software_engineer",
+        "nurse",
+        "journalist",
+        "architect",
+        "executive_assistant",
+        "calligrapher_hobbyist"
+      ],
+      "ranked": [
+        {
+          "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+          "median_price": 120.0,
+          "buy_rate": 0.9333,
+          "mean_price": 118.67,
+          "price_std": 81.15,
+          "prices": [
+            25.0,
+            250.0,
+            0.0,
+            250.0,
+            50.0,
+            150.0,
+            75.0,
+            120.0,
+            35.0,
+            75.0,
+            50.0,
+            150.0,
+            250.0,
+            150.0,
+            150.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Avery Brooks",
+              "buy": true,
+              "max_price": 25.0,
+              "reason": "Stylish and practical for notes, but only if it's affordable for my budget.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"Stylish and practical for notes, but only if it's affordable for my budget.\"\n}"
+            },
+            {
+              "persona_id": "surgeon",
+              "persona_name_hint": "Dr. Elena Ruiz",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "The elegant design and premium features match my professional needs and aesthetic preferences.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium features match my professional needs and aesthetic preferences.\"\n}"
+            },
+            {
+              "persona_id": "rancher",
+              "persona_name_hint": "Caleb Turner",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Too focused on style; I need a pen that lasts in rugged conditions, not just looks good.",
+              "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on style; I need a pen that lasts in rugged conditions, not just looks good.\"\n}"
+            },
+            {
+              "persona_id": "attorney",
+              "persona_name_hint": "Jordan Patel",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "The elegant design and premium materials align with my professional image and negotiation needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium materials align with my professional image and negotiation needs.\"\n}"
+            },
+            {
+              "persona_id": "high_school_teacher",
+              "persona_name_hint": "Monica Greene",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "The elegant design and classic nib appeal to my professional needs as a teacher.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"The elegant design and classic nib appeal to my professional needs as a teacher.\"\n}"
+            },
+            {
+              "persona_id": "startup_founder",
+              "persona_name_hint": "Noah Kim",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "Sleek design and gold accents signal professionalism in pitches, enhancing my image.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Sleek design and gold accents signal professionalism in pitches, enhancing my image.\"\n}"
+            },
+            {
+              "persona_id": "retired_veteran",
+              "persona_name_hint": "Walter Hayes",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "Quality craftsmanship and classic design appeal to my values; I appreciate lasting items for my personal writing.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Quality craftsmanship and classic design appeal to my values; I appreciate lasting items for my personal writing.\" \n}"
+            },
+            {
+              "persona_id": "graphic_designer",
+              "persona_name_hint": "Lina Moreau",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and gold accents align with my aesthetic values in everyday objects.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and gold accents align with my aesthetic values in everyday objects.\" \n}"
+            },
+            {
+              "persona_id": "small_business_owner",
+              "persona_name_hint": "Priya Nair",
+              "buy": true,
+              "max_price": 35.0,
+              "reason": "The elegant design and premium feel can enhance my professional image while signing important documents.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 35,\n  \"reason\": \"The elegant design and premium feel can enhance my professional image while signing important documents.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Mateo Alvarez",
+              "buy": true,
+              "max_price": 75.0,
+              "reason": "Sleek design and classic nib align with my minimalist preferences for quality tools.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Sleek design and classic nib align with my minimalist preferences for quality tools.\"\n}"
+            },
+            {
+              "persona_id": "nurse",
+              "persona_name_hint": "Sofia Rossi",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "Elegant design and comfortable grip fit my professional needs for reliable writing tools.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"Elegant design and comfortable grip fit my professional needs for reliable writing tools.\"\n}"
+            },
+            {
+              "persona_id": "journalist",
+              "persona_name_hint": "Amir Haddad",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "Sleek design and premium features appeal to my need for reliability and professionalism in my work.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Sleek design and premium features appeal to my need for reliability and professionalism in my work.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Hannah Vogel",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "The elegant design and premium materials align with my appreciation for timeless, functional aesthetics.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium materials align with my appreciation for timeless, functional aesthetics.\"\n}"
+            },
+            {
+              "persona_id": "executive_assistant",
+              "persona_name_hint": "Gabriela Costa",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "Elegant design and premium look fit my professional needs for high-stakes documentation.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Elegant design and premium look fit my professional needs for high-stakes documentation.\"\n}"
+            },
+            {
+              "persona_id": "calligrapher_hobbyist",
+              "persona_name_hint": "Ethan Park",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "The elegant design and classic nib appeal to my calligraphy passion and need for expressive writing.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The elegant design and classic nib appeal to my calligraphy passion and need for expressive writing.\"\n}"
+            }
+          ]
+        },
+        {
+          "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+          "median_price": 0.0,
+          "buy_rate": 0.4667,
+          "mean_price": 61.33,
+          "price_std": 78.73,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            50.0,
+            120.0,
+            50.0,
+            150.0,
+            250.0,
+            150.0,
+            150.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Avery Brooks",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "surgeon",
+              "persona_name_hint": "Dr. Elena Ruiz",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "rancher",
+              "persona_name_hint": "Caleb Turner",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "attorney",
+              "persona_name_hint": "Jordan Patel",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "high_school_teacher",
+              "persona_name_hint": "Monica Greene",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "startup_founder",
+              "persona_name_hint": "Noah Kim",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "retired_veteran",
+              "persona_name_hint": "Walter Hayes",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "graphic_designer",
+              "persona_name_hint": "Lina Moreau",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "Failed to parse model response.",
+              "raw_response": ""
+            },
+            {
+              "persona_id": "small_business_owner",
+              "persona_name_hint": "Priya Nair",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "It's professional and elegant, fits my business needs, and I value quality for customer interactions.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It's professional and elegant, fits my business needs, and I value quality for customer interactions.\"\n}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Mateo Alvarez",
+              "buy": true,
+              "max_price": 120.0,
+              "reason": "The elegant design and smooth writing align with my focus on quality tools for productivity.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and smooth writing align with my focus on quality tools for productivity.\"\n}"
+            },
+            {
+              "persona_id": "nurse",
+              "persona_name_hint": "Sofia Rossi",
+              "buy": true,
+              "max_price": 50.0,
+              "reason": "It looks professional and reliable, perfect for my long shifts and note-taking needs.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It looks professional and reliable, perfect for my long shifts and note-taking needs.\"\n}"
+            },
+            {
+              "persona_id": "journalist",
+              "persona_name_hint": "Amir Haddad",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "It combines elegance and smooth writing, essential for my fast-paced journalism.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"It combines elegance and smooth writing, essential for my fast-paced journalism.\"\n}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Hannah Vogel",
+              "buy": true,
+              "max_price": 250.0,
+              "reason": "Elegant design and smooth writing align with my appreciation for precision and quality in professional tools.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"Elegant design and smooth writing align with my appreciation for precision and quality in professional tools.\"\n}"
+            },
+            {
+              "persona_id": "executive_assistant",
+              "persona_name_hint": "Gabriela Costa",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "The pen's elegant design and smooth writing align with my professional image and needs for high-stakes tasks.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The pen's elegant design and smooth writing align with my professional image and needs for high-stakes tasks.\"\n}"
+            },
+            {
+              "persona_id": "calligrapher_hobbyist",
+              "persona_name_hint": "Ethan Park",
+              "buy": true,
+              "max_price": 150.0,
+              "reason": "The elegant design and smooth writing align with my calligraphy passion and marketing profession.",
+              "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The elegant design and smooth writing align with my calligraphy passion and marketing profession.\"\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final_ranked": [
+    {
+      "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+      "median_price": 120.0,
+      "buy_rate": 0.9333,
+      "mean_price": 118.67,
+      "price_std": 81.15,
+      "prices": [
+        25.0,
+        250.0,
+        0.0,
+        250.0,
+        50.0,
+        150.0,
+        75.0,
+        120.0,
+        35.0,
+        75.0,
+        50.0,
+        150.0,
+        250.0,
+        150.0,
+        150.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Avery Brooks",
+          "buy": true,
+          "max_price": 25.0,
+          "reason": "Stylish and practical for notes, but only if it's affordable for my budget.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 25,\n  \"reason\": \"Stylish and practical for notes, but only if it's affordable for my budget.\"\n}"
+        },
+        {
+          "persona_id": "surgeon",
+          "persona_name_hint": "Dr. Elena Ruiz",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "The elegant design and premium features match my professional needs and aesthetic preferences.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium features match my professional needs and aesthetic preferences.\"\n}"
+        },
+        {
+          "persona_id": "rancher",
+          "persona_name_hint": "Caleb Turner",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Too focused on style; I need a pen that lasts in rugged conditions, not just looks good.",
+          "raw_response": "{\n  \"buy\": false,\n  \"max_price\": 0,\n  \"reason\": \"Too focused on style; I need a pen that lasts in rugged conditions, not just looks good.\"\n}"
+        },
+        {
+          "persona_id": "attorney",
+          "persona_name_hint": "Jordan Patel",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "The elegant design and premium materials align with my professional image and negotiation needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium materials align with my professional image and negotiation needs.\"\n}"
+        },
+        {
+          "persona_id": "high_school_teacher",
+          "persona_name_hint": "Monica Greene",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "The elegant design and classic nib appeal to my professional needs as a teacher.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"The elegant design and classic nib appeal to my professional needs as a teacher.\"\n}"
+        },
+        {
+          "persona_id": "startup_founder",
+          "persona_name_hint": "Noah Kim",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "Sleek design and gold accents signal professionalism in pitches, enhancing my image.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Sleek design and gold accents signal professionalism in pitches, enhancing my image.\"\n}"
+        },
+        {
+          "persona_id": "retired_veteran",
+          "persona_name_hint": "Walter Hayes",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "Quality craftsmanship and classic design appeal to my values; I appreciate lasting items for my personal writing.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Quality craftsmanship and classic design appeal to my values; I appreciate lasting items for my personal writing.\" \n}"
+        },
+        {
+          "persona_id": "graphic_designer",
+          "persona_name_hint": "Lina Moreau",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and gold accents align with my aesthetic values in everyday objects.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and gold accents align with my aesthetic values in everyday objects.\" \n}"
+        },
+        {
+          "persona_id": "small_business_owner",
+          "persona_name_hint": "Priya Nair",
+          "buy": true,
+          "max_price": 35.0,
+          "reason": "The elegant design and premium feel can enhance my professional image while signing important documents.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 35,\n  \"reason\": \"The elegant design and premium feel can enhance my professional image while signing important documents.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Mateo Alvarez",
+          "buy": true,
+          "max_price": 75.0,
+          "reason": "Sleek design and classic nib align with my minimalist preferences for quality tools.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 75,\n  \"reason\": \"Sleek design and classic nib align with my minimalist preferences for quality tools.\"\n}"
+        },
+        {
+          "persona_id": "nurse",
+          "persona_name_hint": "Sofia Rossi",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "Elegant design and comfortable grip fit my professional needs for reliable writing tools.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"Elegant design and comfortable grip fit my professional needs for reliable writing tools.\"\n}"
+        },
+        {
+          "persona_id": "journalist",
+          "persona_name_hint": "Amir Haddad",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "Sleek design and premium features appeal to my need for reliability and professionalism in my work.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Sleek design and premium features appeal to my need for reliability and professionalism in my work.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Hannah Vogel",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "The elegant design and premium materials align with my appreciation for timeless, functional aesthetics.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"The elegant design and premium materials align with my appreciation for timeless, functional aesthetics.\"\n}"
+        },
+        {
+          "persona_id": "executive_assistant",
+          "persona_name_hint": "Gabriela Costa",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "Elegant design and premium look fit my professional needs for high-stakes documentation.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"Elegant design and premium look fit my professional needs for high-stakes documentation.\"\n}"
+        },
+        {
+          "persona_id": "calligrapher_hobbyist",
+          "persona_name_hint": "Ethan Park",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "The elegant design and classic nib appeal to my calligraphy passion and need for expressive writing.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The elegant design and classic nib appeal to my calligraphy passion and need for expressive writing.\"\n}"
+        }
+      ]
+    },
+    {
+      "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+      "median_price": 0.0,
+      "buy_rate": 0.4667,
+      "mean_price": 61.33,
+      "price_std": 78.73,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        50.0,
+        120.0,
+        50.0,
+        150.0,
+        250.0,
+        150.0,
+        150.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Avery Brooks",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "surgeon",
+          "persona_name_hint": "Dr. Elena Ruiz",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "rancher",
+          "persona_name_hint": "Caleb Turner",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "attorney",
+          "persona_name_hint": "Jordan Patel",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "high_school_teacher",
+          "persona_name_hint": "Monica Greene",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "startup_founder",
+          "persona_name_hint": "Noah Kim",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "retired_veteran",
+          "persona_name_hint": "Walter Hayes",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "graphic_designer",
+          "persona_name_hint": "Lina Moreau",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "Failed to parse model response.",
+          "raw_response": ""
+        },
+        {
+          "persona_id": "small_business_owner",
+          "persona_name_hint": "Priya Nair",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "It's professional and elegant, fits my business needs, and I value quality for customer interactions.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It's professional and elegant, fits my business needs, and I value quality for customer interactions.\"\n}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Mateo Alvarez",
+          "buy": true,
+          "max_price": 120.0,
+          "reason": "The elegant design and smooth writing align with my focus on quality tools for productivity.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 120,\n  \"reason\": \"The elegant design and smooth writing align with my focus on quality tools for productivity.\"\n}"
+        },
+        {
+          "persona_id": "nurse",
+          "persona_name_hint": "Sofia Rossi",
+          "buy": true,
+          "max_price": 50.0,
+          "reason": "It looks professional and reliable, perfect for my long shifts and note-taking needs.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 50,\n  \"reason\": \"It looks professional and reliable, perfect for my long shifts and note-taking needs.\"\n}"
+        },
+        {
+          "persona_id": "journalist",
+          "persona_name_hint": "Amir Haddad",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "It combines elegance and smooth writing, essential for my fast-paced journalism.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"It combines elegance and smooth writing, essential for my fast-paced journalism.\"\n}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Hannah Vogel",
+          "buy": true,
+          "max_price": 250.0,
+          "reason": "Elegant design and smooth writing align with my appreciation for precision and quality in professional tools.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 250,\n  \"reason\": \"Elegant design and smooth writing align with my appreciation for precision and quality in professional tools.\"\n}"
+        },
+        {
+          "persona_id": "executive_assistant",
+          "persona_name_hint": "Gabriela Costa",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "The pen's elegant design and smooth writing align with my professional image and needs for high-stakes tasks.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The pen's elegant design and smooth writing align with my professional image and needs for high-stakes tasks.\"\n}"
+        },
+        {
+          "persona_id": "calligrapher_hobbyist",
+          "persona_name_hint": "Ethan Park",
+          "buy": true,
+          "max_price": 150.0,
+          "reason": "The elegant design and smooth writing align with my calligraphy passion and marketing profession.",
+          "raw_response": "{\n  \"buy\": true,\n  \"max_price\": 150,\n  \"reason\": \"The elegant design and smooth writing align with my calligraphy passion and marketing profession.\"\n}"
+        }
+      ]
+    }
+  ]
+}

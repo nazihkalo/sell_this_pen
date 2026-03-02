@@ -1,0 +1,29 @@
+pen_name: "Stylized fountain pen"
+visible_attributes:
+  pen_type: "fountain pen"
+  silhouette: "slim, tapered, capped"
+  body_finish: "dark glossy black/navy gradient"
+  cap_finish: "dark glossy black/navy gradient"
+  accents:
+    - "gold clip"
+    - "gold cap band"
+    - "gold trim ring near grip"
+    - "gold-toned nib"
+  nib:
+    color: "gold"
+    style: "classic split nib with breather hole"
+  style_tags:
+    - "professional"
+    - "premium"
+    - "elegant"
+    - "minimal"
+  condition: "clean, polished, no visible wear"
+constraints:
+  cannot_claim:
+    - "brand name"
+    - "material composition"
+    - "refill system"
+    - "waterproof ink"
+    - "ergonomic certification"
+    - "exact durability specs"
+

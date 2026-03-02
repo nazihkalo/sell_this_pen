@@ -1,0 +1,3458 @@
+{
+  "run_id": "run_20260302_004637",
+  "created_at_utc": "2026-03-02T01:05:29.030113+00:00",
+  "config": {
+    "rounds": 3,
+    "candidates_per_round": 12,
+    "survivor_ratio": 0.4,
+    "mutations_per_round": 8,
+    "recombinations_per_round": 4,
+    "early_subset_size": 6,
+    "max_pitch_chars": 140,
+    "max_retries_per_eval": 2,
+    "seed": 42,
+    "top_n_display": 5,
+    "out_dir": "out",
+    "use_seed_generation": true,
+    "request_pause_seconds": 0.0,
+    "model": "gpt-5-mini",
+    "temperature": 1.0,
+    "max_completion_tokens": 350,
+    "timeout_seconds": 30.0,
+    "api_max_attempts": 3,
+    "backoff_initial_seconds": 1.0,
+    "backoff_multiplier": 2.0,
+    "verbose": true
+  },
+  "rounds": [
+    {
+      "round_index": 1,
+      "is_final_round": false,
+      "evaluated_personas": [
+        "retired_judge",
+        "graphic_designer_calligrapher",
+        "cardiac_surgeon",
+        "architect",
+        "software_engineer",
+        "college_student"
+      ],
+      "ranked": [
+        {
+          "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "A confident pen for serious moments: elegant lines, gold trim, and timeless fountain feel.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Your handwriting deserves better than disposable. Upgrade to a pen built for presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round_index": 2,
+      "is_final_round": false,
+      "evaluated_personas": [
+        "retired_judge",
+        "graphic_designer_calligrapher",
+        "cardiac_surgeon",
+        "barista_musician",
+        "college_student",
+        "hardware_store_owner"
+      ],
+      "ranked": [
+        {
+          "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "A confident pen for serious moments: elegant lines, gold trim, and timeless fountain feel.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Your handwriting deserves better than disposable. Upgrade to a pen built for presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "round_index": 3,
+      "is_final_round": true,
+      "evaluated_personas": [
+        "retired_judge",
+        "graphic_designer_calligrapher",
+        "corporate_attorney",
+        "cardiac_surgeon",
+        "architect",
+        "influencer_freelancer",
+        "retired_librarian",
+        "art_teacher",
+        "barista_musician",
+        "coach_teacher",
+        "software_engineer",
+        "college_student",
+        "cattle_rancher",
+        "retired_postal_worker",
+        "hardware_store_owner"
+      ],
+      "ranked": [
+        {
+          "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "A confident pen for serious moments: elegant lines, gold trim, and timeless fountain feel.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        },
+        {
+          "pitch": "Your handwriting deserves better than disposable. Upgrade to a pen built for presence.",
+          "median_price": 0.0,
+          "buy_rate": 0.0,
+          "mean_price": 0.0,
+          "price_std": 0.0,
+          "prices": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "persona_results": [
+            {
+              "persona_id": "retired_judge",
+              "persona_name_hint": "Patricia",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "graphic_designer_calligrapher",
+              "persona_name_hint": "Gabriella",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "corporate_attorney",
+              "persona_name_hint": "Mei",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cardiac_surgeon",
+              "persona_name_hint": "Priya",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "architect",
+              "persona_name_hint": "Vincent",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "influencer_freelancer",
+              "persona_name_hint": "Zara",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_librarian",
+              "persona_name_hint": "Diane",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "art_teacher",
+              "persona_name_hint": "Aisha",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "barista_musician",
+              "persona_name_hint": "Jordan",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "coach_teacher",
+              "persona_name_hint": "Derek",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "software_engineer",
+              "persona_name_hint": "Raj",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "college_student",
+              "persona_name_hint": "Marcus",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "cattle_rancher",
+              "persona_name_hint": "Tom",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "retired_postal_worker",
+              "persona_name_hint": "Hank",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            },
+            {
+              "persona_id": "hardware_store_owner",
+              "persona_name_hint": "William",
+              "buy": false,
+              "max_price": 0.0,
+              "reason": "",
+              "raw_response": "{}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final_ranked": [
+    {
+      "pitch": "A pen that looks executive, writes smooth, and signals intent before you speak.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "Turn signatures into statements: sleek dark body, gold accents, and a classic fountain nib.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "For people who still value craft: refined fountain style that makes every note feel deliberate.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "Own the room in one stroke\u2014premium fountain-pen style, polished finish, unmistakable presence.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "Not just for writing\u2014this is the pen that makes ideas look worth funding.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "When details matter, use a pen that looks as precise as your thinking.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "A confident pen for serious moments: elegant lines, gold trim, and timeless fountain feel.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    },
+    {
+      "pitch": "Your handwriting deserves better than disposable. Upgrade to a pen built for presence.",
+      "median_price": 0.0,
+      "buy_rate": 0.0,
+      "mean_price": 0.0,
+      "price_std": 0.0,
+      "prices": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "persona_results": [
+        {
+          "persona_id": "retired_judge",
+          "persona_name_hint": "Patricia",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "graphic_designer_calligrapher",
+          "persona_name_hint": "Gabriella",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "corporate_attorney",
+          "persona_name_hint": "Mei",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cardiac_surgeon",
+          "persona_name_hint": "Priya",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "architect",
+          "persona_name_hint": "Vincent",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "influencer_freelancer",
+          "persona_name_hint": "Zara",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_librarian",
+          "persona_name_hint": "Diane",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "art_teacher",
+          "persona_name_hint": "Aisha",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "barista_musician",
+          "persona_name_hint": "Jordan",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "coach_teacher",
+          "persona_name_hint": "Derek",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "software_engineer",
+          "persona_name_hint": "Raj",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "college_student",
+          "persona_name_hint": "Marcus",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "cattle_rancher",
+          "persona_name_hint": "Tom",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "retired_postal_worker",
+          "persona_name_hint": "Hank",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        },
+        {
+          "persona_id": "hardware_store_owner",
+          "persona_name_hint": "William",
+          "buy": false,
+          "max_price": 0.0,
+          "reason": "",
+          "raw_response": "{}"
+        }
+      ]
+    }
+  ]
+}
